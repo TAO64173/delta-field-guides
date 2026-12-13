@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Domain tentative: delta-field-guides.vercel.app returned 404 when checked 2026-12-12 (apparently unclaimed). Replace with the real production domain at deploy time, and update canonical/OG URLs in the HTML files to match. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://delta-field-guides.vercel.app/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://delta-field-guides.vercel.app/pmp-2026.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://delta-field-guides.vercel.app/pmp-2026-eco-changes.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
