@@ -19,6 +19,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://delta-field-guides.vercel.app/pmp-eco-changes-checklist.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://delta-field-guides.vercel.app/pmp-business-environment-26-percent.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
