@@ -1,5 +1,3 @@
-# Domain tentative: delta-field-guides.vercel.app returned 404 when checked 2026-12-12
-# (apparently unclaimed). Update the Sitemap line to the real production domain at deploy time.
 User-agent: *
 Allow: /
 
