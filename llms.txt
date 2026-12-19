@@ -1,0 +1,18 @@
+# Delta Field Guides
+
+> Unofficial guides to the PMP exam's July 2026 ECO revision for people who already own older PMP study materials. Not affiliated with PMI; no pass guarantee; does not provide the 35 contact hours.
+
+## Core pages
+
+- [PMP 2026 ECO Delta Guide ($12.99)](https://delta-field-guides.vercel.app/pmp-2026.html): What changed in the 2026 ECO and the narrow delta guide for old-book owners.
+- [PMP 2026 ECO changes explained](https://delta-field-guides.vercel.app/pmp-2026-eco-changes.html): Domain weights (People 33% / Process 41% / Business Environment 26%), new item types, and whether you need new materials.
+- [PMP ECO changes checklist](https://delta-field-guides.vercel.app/pmp-eco-changes-checklist.html): Free self-check list of what to relearn under the 2026 ECO.
+
+## Guides
+
+- [Business Environment at 26%](https://delta-field-guides.vercel.app/pmp-business-environment-26-percent.html): What the jump from 8% to 26% means for study time.
+- [Case and scenario questions](https://delta-field-guides.vercel.app/pmp-case-scenario-questions.html): How the new case/scenario item type works.
+- [Graphic-based questions](https://delta-field-guides.vercel.app/pmp-graphic-based-questions.html): How graphic-based items work in the 2026 exam.
+- [35 hours December 2026 rule](https://delta-field-guides.vercel.app/pmp-35-hours-december-2026-rule.html): The provider rule effective 2026-12-01 and grandfathering of earlier completions.
+- [Associate degree: 48 months](https://delta-field-guides.vercel.app/pmp-associate-degree-48-months-eligibility.html): PMP eligibility with an associate degree — 48 months of experience, not 60.
+- [About and method](https://delta-field-guides.vercel.app/about.html): How these guides are made and sourced.
