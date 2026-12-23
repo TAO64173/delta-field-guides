@@ -4,6 +4,7 @@
 
 ## Core pages
 
+- [Delta Field Guides home](https://delta-field-guides.vercel.app/): Hub for the PMP 2026 ECO delta guide and free intent pages.
 - [PMP 2026 ECO Delta Guide ($12.99)](https://delta-field-guides.vercel.app/pmp-2026.html): What changed in the 2026 ECO and the narrow delta guide for old-book owners.
 - [PMP 2026 ECO changes explained](https://delta-field-guides.vercel.app/pmp-2026-eco-changes.html): Domain weights (People 33% / Process 41% / Business Environment 26%), new item types, and whether you need new materials.
 - [PMP ECO changes checklist](https://delta-field-guides.vercel.app/pmp-eco-changes-checklist.html): Free self-check list of what to relearn under the 2026 ECO.
@@ -15,4 +16,8 @@
 - [Graphic-based questions](https://delta-field-guides.vercel.app/pmp-graphic-based-questions.html): How graphic-based items work in the 2026 exam.
 - [35 hours December 2026 rule](https://delta-field-guides.vercel.app/pmp-35-hours-december-2026-rule.html): The provider rule effective 2026-12-01 and grandfathering of earlier completions.
 - [Associate degree: 48 months](https://delta-field-guides.vercel.app/pmp-associate-degree-48-months-eligibility.html): PMP eligibility with an associate degree — 48 months of experience, not 60.
+- [PMP exam format 2026](https://delta-field-guides.vercel.app/pmp-exam-format-2026.html): 180 questions, 240 minutes, two breaks, pacing checkpoints, and a mock-exam checklist.
+- [PMP application audit 2026](https://delta-field-guides.vercel.app/pmp-application-audit-2026.html): Audit documents, the 90-day window, and the 1-year suspension.
+- [What counts as PMP experience in 2026](https://delta-field-guides.vercel.app/pmp-experience-what-counts-2026.html): Leading projects counts even without a project-manager title; routine operations do not.
+- [PMP retake rules 2026](https://delta-field-guides.vercel.app/pmp-retake-rules-2026.html): Three attempts in the 1-year eligibility period, with a backwards scheduling worksheet.
 - [About and method](https://delta-field-guides.vercel.app/about.html): How these guides are made and sourced.
