@@ -21,3 +21,5 @@
 - [What counts as PMP experience in 2026](https://delta-field-guides.vercel.app/pmp-experience-what-counts-2026.html): Leading projects counts even without a project-manager title; routine operations do not.
 - [PMP retake rules 2026](https://delta-field-guides.vercel.app/pmp-retake-rules-2026.html): Three attempts in the 1-year eligibility period, with a backwards scheduling worksheet.
 - [About and method](https://delta-field-guides.vercel.app/about.html): How these guides are made and sourced.
+- [Do you need PMBOK Guide - Eighth Edition for the PMP in 2026?](https://delta-field-guides.vercel.app/pmp-pmbok-8-do-you-need-it-2026.html): PMBOK 8 was published 2025-11-20; what changed, what the ECO actually references, and how to study without buying first.
+- [PMP exam cost in 2026: member $425 vs non-member $675](https://delta-field-guides.vercel.app/pmp-exam-cost-2026-member-vs-nonmember.html): Whether joining PMI first saves money, plus retake, reexamination, and renewal costs.
